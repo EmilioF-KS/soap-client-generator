@@ -1,0 +1,7 @@
+com\chubb\generator\SoapClientConfig$ClientGenerationOptions.class
+com\chubb\generator\SoapClientConfig$LoggingConfig.class
+com\chubb\generator\SoapClientConfig.class
+com\chubb\generator\SoapClientGenerator.class
+com\chubb\generator\WsdlDiscoveryService.class
+com\chubb\generator\SoapClientGeneratorService.class
+com\chubb\generator\WsdlDiscoveryService$WsdlFileInfo.class

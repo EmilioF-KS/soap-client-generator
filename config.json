@@ -1,0 +1,33 @@
+{
+  "sourceDirectories": [
+    "C:\\CHUBB\\LocationMediationLibrary",
+    "C:\\CHUBB\\LocationLibrary"
+  ],
+  "outputDirectory": "C:\\Generated Java Code\\SoapClients",
+  "xsdJarPaths": {
+    "coreLibrary": "C:\\Generated Java Code\\EnhancedXsdConversion\\build\\CoreLibrary.jar",
+    "corporateLibrary": "C:\\Generated Java Code\\EnhancedXsdConversion\\build\\CorporateLibrary.jar",
+    "locationLibrary": "C:\\Generated Java Code\\EnhancedXsdConversion\\build\\LocationLibrary.jar",
+    "producerLibrary": "C:\\Generated Java Code\\EnhancedXsdConversion\\build\\ProducerLibrary.jar"
+  },
+  "wsdlFileExtensions": [".wsdl"],
+  "packageMappings": {
+    "LocationMediationLibrary": "com.chubb.location.mediation",
+    "LocationLibrary": "com.chubb.location.library",
+    "LocationServices": "com.chubb.location.services",
+    "ProducerLibrary": "com.chubb.producer"
+  },
+  "clientGenerationOptions": {
+    "generateAsyncMethods": true,
+    "generateSyncMethods": true,
+    "addLogging": true,
+    "addErrorHandling": true,
+    "addTimeoutConfiguration": true
+  },
+  "logging": {
+    "level": "INFO",
+    "includeTimestamp": true,
+    "logToFile": true,
+    "logFile": "soap-client-generation.log"
+  }
+} 
