@@ -1,0 +1,17 @@
+version: '3.8'
+
+services:
+  soap-client-generator:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=docker
+    volumes:
+      - ./config.json:/app/config.json
+    networks:
+      - soap-network
+
+networks:
+  soap-network:
+    driver: bridge

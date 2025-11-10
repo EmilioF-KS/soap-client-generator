@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: soap-client-generator
+  labels:
+    app: soap-client-generator
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: soap-client-generator
+  template:
+    metadata:
+      labels:
+        app: soap-client-generator
+    spec:
+      containers:
+      - name: soap-client-generator
+        image: your-acr.azurecr.io/soap-client-generator:latest
+        ports:
+        - containerPort: 8080
+        volumeMounts:
+        - name: config-volume
+          mountPath: /app/config.json
+          subPath: config.json
+      volumes:
+      - name: config-volume
+        configMap:
+          name: soap-client-config
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: soap-client-generator-service
+spec:
+  selector:
+    app: soap-client-generator
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8080
+  type: LoadBalancer
